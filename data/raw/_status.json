@@ -1,37 +1,36 @@
 {
   "parfumerie": {
     "ok": false,
-    "lastAttempt": "2026-12-16T04:38:57.744Z",
+    "lastAttempt": "2026-12-16T19:46:24.579Z",
     "error": "HTTP 403 (bloqueado) https://www.parfumerie.com.ar/fragancias/hombre.html?p=1&product_list_limit=48"
   },
   "pigmento": {
     "ok": true,
-    "lastAttempt": "2026-12-16T04:39:01.644Z",
-    "rows": 462,
-    "seconds": 5
+    "lastAttempt": "2026-12-16T19:46:32.566Z",
+    "rows": 477,
+    "seconds": 9
   },
   "beauty24": {
     "ok": true,
-    "lastAttempt": "2026-12-16T04:39:08.527Z",
-    "rows": 1021,
-    "seconds": 11
+    "lastAttempt": "2026-12-16T19:46:40.303Z",
+    "rows": 1013,
+    "seconds": 16
   },
   "rouge": {
     "ok": true,
-    "lastAttempt": "2026-12-16T04:39:07.197Z",
-    "rows": 1195,
-    "seconds": 10
+    "lastAttempt": "2026-12-16T19:46:42.703Z",
+    "rows": 1189,
+    "seconds": 19
   },
   "ruizyroca": {
     "ok": true,
-    "lastAttempt": "2026-12-16T04:39:26.637Z",
-    "rows": 569,
-    "seconds": 30
+    "lastAttempt": "2026-12-16T19:47:10.371Z",
+    "rows": 562,
+    "seconds": 47
   },
   "juleriaque": {
-    "ok": true,
-    "lastAttempt": "2026-12-16T04:39:39.018Z",
-    "rows": 2538,
-    "seconds": 42
+    "ok": false,
+    "lastAttempt": "2026-12-16T19:46:45.247Z",
+    "error": "HTTP 500 https://www.juleriaque.com.ar/api/catalog_system/pub/products/search?fq=C%3A%2F100000001%2F100000002%2F100000046%2F&_from=500&_to=549"
   }
 }
