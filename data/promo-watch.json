@@ -1,7 +1,7 @@
 {
   "Juleriaque": {
     "url": "https://www.juleriaque.com.ar/beneficios",
-    "checkedAt": "2026-12-23T17:01:15.630Z",
+    "checkedAt": "2026-12-24T17:01:40.378Z",
     "blocks": [
       "Beneficios American Express · DEL 1 AL 24/DIC · HASTA 12 CUOTAS SIN INTERÉS · TARJETAS: Tarjetas American Express directas y bancarias emitidas por bancos autorizados: Santander, Galicia, Patagonia y Macro. El beneficio no aplica a AMEX del banco HSBC. VIGENCIA: Del 1 al 24 de Diciembre 2026. PROMOCIÓN: Hasta 12 cuotas sin interés en todas las marcas. Sucursales y tienda on-line.",
       "Beneficios Galicia Eminent · TODOS LOS DÍAS EXCEPTO MARTES · HASTA 18 CUOTAS SIN INTERÉS · TARJETAS: Tarjeta crédito MasterCard de la cartera General y Eminent. PROMOCIÓN: Hasta 18 cuotas sin interés en todas las marcas sin mínimo de compra. FRECUENCIA: Todos los días excepto Martes. VIGENCIA: Hasta el 31 de Diciembre 2026. Sucursales y tienda on-line.",
@@ -11,7 +11,7 @@
   },
   "Rouge": {
     "url": "https://www.perfumeriasrouge.com/ayuda/medios-pagos",
-    "checkedAt": "2026-12-23T17:01:15.713Z",
+    "checkedAt": "2026-12-24T17:01:41.444Z",
     "blocks": [
       "D · MASTERCARD CRÉDITO · Ver Legales · Tarjetas Mastercard Crédito emitida por Galicia. · Vigencia Hasta el 31/12/2026 · Días Todos los días · Promoción 18 cuotas sin interés con Mastercard Crédito. No aplica en pagos con Mercado Pago ni MODO. · Canales Locales y web · 10%OFF · + 10 CUOTAS SIN INTERÉS · L · M · M · J · V",
       "D · VISA Y AMEX · Ver Legales · Tarjetas Visa y American Express Crédito emitidas por Galicia (cartera general y Eminent). · Vigencia 05/12/2026 al 31/12/2026 · Días Todos los días · Promoción 12 cuotas sin interés con Visa y American Express, para todas las carteras (general y Eminent). No aplica en pagos con Mercado Pago ni MODO. · Canales Locales y web · CUOTAS · PLAN Z - PLAN 6 - PLAN 12 · L · M · M · J · V · S · D · NARANJA X - TARJETA DE CRÉDITO",
@@ -21,7 +21,7 @@
   },
   "Beauty 24": {
     "url": "https://www.beauty24.com.ar/ayuda/medios-pagos",
-    "checkedAt": "2026-12-23T17:01:24.517Z",
+    "checkedAt": "2026-12-24T17:01:43.109Z",
     "blocks": [
       "Contactate con nosotros · Sucursales · HASTA 18 CUOTAS · SIN INTERÉS CON MASTER DE GALICIA PARA CLIENTES EMINENT · Promos Bancarias · Entrar · PERFUMES · MAQUILLAJE · TRATAMIENTO · CAPILARES · ÁRABES · K-BEAUTY · NEW&NOW · REGALOS POR COMPRA · MARCAS",
       "D · Mastercard Crédito · Ver Legales · Tarjetas Mastercard Crédito emitida por Galicia. · Vigencia Hasta el 31/12/2026 · Días Todos los días · Promoción 18 cuotas sin interés con Mastercard Crédito. No aplica en pagos con Mercado Pago ni MODO. · Canales Online y locales · 10%OFF · + 6 CUOTAS SIN INTERÉS · L · M · M · J · V",
@@ -32,17 +32,17 @@
   },
   "Pigmento": {
     "url": "https://www.perfumeriaspigmento.com.ar/promociones-bancarias",
-    "checkedAt": "2026-12-23T17:01:31.136Z",
+    "checkedAt": "2026-12-24T17:01:44.130Z",
     "blocks": []
   },
   "Ruiz y Roca": {
     "url": "https://www.ruizyrocaperfumeria.com/promocionesbancarias",
-    "checkedAt": "2026-12-23T17:01:31.657Z",
+    "checkedAt": "2026-12-24T17:01:44.550Z",
     "blocks": []
   },
   "Parfumerie": {
     "url": "https://www.parfumerie.com.ar/metodos-de-pago",
     "error": "HTTP 403 (bloqueado) https://www.parfumerie.com.ar/metodos-de-pago",
-    "failedAt": "2026-12-23T17:01:31.702Z"
+    "failedAt": "2026-12-24T17:01:44.619Z"
   }
 }
